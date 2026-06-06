@@ -1,0 +1,133 @@
+/* =========================
+   GLOBAL MANAGEMENT SYSTEM UI
+   (Instructor / Subject / Section)
+========================= */
+
+/* PAGE WRAPPER (optional per module class) */
+.management-page {
+  width: 100%;
+}
+
+/* CARD */
+.management-page .card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* TITLE */
+.management-page h3 {
+  margin-bottom: 15px;
+  color: #14532d;
+  font-size: 18px;
+}
+
+/* FORM GRID */
+.management-page .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* INPUTS */
+.management-page input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1fae5;
+  background: #f9fffb;
+  outline: none;
+  transition: 0.2s;
+}
+
+.management-page input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+/* PRIMARY BUTTON */
+.management-page .primary-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #16a34a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: 0.2s;
+}
+
+.management-page .primary-btn:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+/* TABLE WRAPPER */
+.management-page .table-wrapper {
+  overflow-x: auto;
+}
+
+/* TABLE */
+.management-page .data-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* TABLE HEADER */
+.management-page .data-table thead {
+  background: #14532d;
+  color: white;
+}
+
+/* CELLS */
+.management-page .data-table th,
+.management-page .data-table td {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* ROWS */
+.management-page .data-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.management-page .data-table tbody tr:hover {
+  background: #f0fdf4;
+}
+
+/* ZEBRA */
+.management-page .data-table tbody tr:nth-child(even) {
+  background: #f9fff9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .management-page .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.assignment-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.left-panel,
+.right-panel {
+  min-height: 500px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .assignment-layout {
+    grid-template-columns: 1fr;
+  }
+}
